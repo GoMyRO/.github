@@ -34,4 +34,4 @@ GoMyRO is developed with an emphasis on maintainability, operational reliability
 
 For commercial inquiries, support, or partnership discussions, use the official GoMyRO contact channels.
 
-TODO: Add official website and support contact when public.
+security@gomyro.com
