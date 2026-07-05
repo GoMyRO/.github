@@ -2,7 +2,7 @@
 
 Thank you for your interest in GoMyRO.
 
-GoMyRO is a commercially developed business management platform. The core platform is not open for public contributions unless this is explicitly stated by GoMyRO in a specific repository.
+GoMyRO is a proprietary, commercially developed business management platform. The core platform is closed source and is not open for public contributions unless this is explicitly stated by GoMyRO in a specific repository.
 
 Public repositories in this organization may include SDKs, connectors, examples, documentation, developer tools, or other supporting materials. Some repositories may accept issues or pull requests, while others may be published for reference only.
 
