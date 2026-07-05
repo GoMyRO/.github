@@ -1,0 +1,53 @@
+name: Feature request
+description: Suggest an improvement for a public GoMyRO repository, SDK, connector, example, or tool.
+title: "[Feature]: "
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: input
+    id: affected-area
+    attributes:
+      label: Affected area
+      description: Which repository, package, connector, SDK, tool, documentation area, or workflow is this about?
+      placeholder: "Example: API examples, documentation, import connector"
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem-to-solve
+    attributes:
+      label: Problem to solve
+      description: What problem, limitation, or workflow gap should this address?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed-solution
+    attributes:
+      label: Proposed solution
+      description: Describe the change or capability you would like to see.
+    validations:
+      required: true
+
+  - type: textarea
+    id: business-value
+    attributes:
+      label: Business value
+      description: Explain the operational, integration, developer, or customer value.
+    validations:
+      required: false
+
+  - type: textarea
+    id: alternatives-considered
+    attributes:
+      label: Alternatives considered
+      description: Describe any workarounds or alternative approaches you have considered.
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Add links, examples, screenshots, diagrams, or related issues if useful.
+    validations:
+      required: false

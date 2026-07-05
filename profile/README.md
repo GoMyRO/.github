@@ -1,43 +1,37 @@
 # GoMyRO
 
-**GoMyRO** is a modern business management platform designed for companies that need control, visibility and operational efficiency across their daily processes.
+GoMyRO is a modern business management platform built for organizations that need structured operations, reliable data, and clear visibility across their daily business processes.
 
-The project is built with a modular ERP mindset, inspired by enterprise-grade systems such as SAP and Microsoft Dynamics 365, while remaining practical, adaptable and focused on real business needs.
+The platform follows an ERP-style approach and supports business areas such as:
 
-## What GoMyRO covers
+- Customer and supplier management
+- Sales, orders, and invoicing
+- Warehouse and inventory control
+- Production and manufacturing workflows
+- Reporting, analytics, and operational insight
+- Integrations with external systems and business tools
+- On-premise and SaaS deployment models
 
-GoMyRO is being developed to support key business areas such as:
+## Commercial Platform
 
-- Customers and suppliers
-- Sales and invoicing
-- Warehouse and inventory
-- Manufacturing and production
-- Credit control
-- Reporting and business analytics
-- On-premise and SaaS deployments
-- Integrations with existing systems
+The core GoMyRO platform is commercially developed and maintained. It is not published as an open-source product unless explicitly stated in a specific repository.
 
-## Vision
+This GitHub organization is prepared for selected public repositories that may include:
 
-Our goal is to help companies move from fragmented tools and manual processes to a structured, reliable and scalable digital platform.
+- SDKs and integration libraries
+- Connectors for external systems
+- API examples and implementation samples
+- Technical documentation
+- Developer tools and utilities
 
-GoMyRO is not just software.  
-It is a long-term operational foundation for companies that want to grow with better data, better processes and better decisions.
+Each repository defines its own status, license, support expectations, and contribution policy. Please review the repository README before opening issues or pull requests.
 
-## Technology
+## Engineering Focus
 
-GoMyRO is developed with a modern Microsoft stack:
+GoMyRO is developed with an emphasis on maintainability, operational reliability, data integrity, and practical business workflows. Public repositories in this organization are intended to support developers, partners, customers, and internal teams working around the GoMyRO ecosystem.
 
-- .NET
-- ASP.NET Core
-- PostgreSQL
-- Docker
-- Cloud and on-premise deployment models
+## Contact
 
-## Status
+For commercial inquiries, support, or partnership discussions, use the official GoMyRO contact channels.
 
-GoMyRO is actively developed and currently focused on real-world ERP scenarios, production workflows, data synchronization and business reporting.
-
----
-
-Built with care, discipline and a long-term vision.
+TODO: Add official website and support contact when public.

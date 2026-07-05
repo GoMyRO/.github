@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Commercial support
+    url: https://example.com/support
+    about: "TODO: Replace with the official GoMyRO commercial support URL."
+  - name: Security reports
+    url: mailto:security@gomyro.com
+    about: "TODO: Confirm this mailbox is active before publishing. Do not report vulnerabilities in public issues."
+  - name: Documentation
+    url: https://example.com/docs
+    about: "TODO: Replace with the official GoMyRO documentation URL."

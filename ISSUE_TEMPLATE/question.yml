@@ -1,0 +1,41 @@
+name: Question
+description: Ask a question about a public GoMyRO repository, SDK, connector, example, or documentation.
+title: "[Question]: "
+labels: ["question", "needs-triage"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+      description: What would you like to know?
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Include enough background for us to understand your use case.
+    validations:
+      required: false
+
+  - type: input
+    id: repository-component
+    attributes:
+      label: Repository/component
+      description: Which repository, package, connector, SDK, tool, or documentation page is this related to?
+      placeholder: "Example: gomyro-sdk-dotnet, API examples, documentation"
+    validations:
+      required: false
+
+  - type: textarea
+    id: checked
+    attributes:
+      label: What has already been checked
+      description: List documentation, README sections, issues, discussions, or examples you already reviewed.
+      placeholder: |
+        - README:
+        - Documentation:
+        - Existing issues/discussions:
+    validations:
+      required: false
