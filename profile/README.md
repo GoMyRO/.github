@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="../assets/banner.png" width="100%">
+</p>
+
 # GoMyRO
 
 GoMyRO is a modern business management platform built for organizations that need structured operations, reliable data, and clear visibility across their daily business processes.
