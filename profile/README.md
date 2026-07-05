@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../assets/gomyro-organization-banner.png" alt="GoMyRO - Enterprise Business Platform" width="100%">
+  <img src="../assets/banner.png" alt="GoMyRO - Enterprise Business Platform" width="100%">
 </p>
 
 # GoMyRO
